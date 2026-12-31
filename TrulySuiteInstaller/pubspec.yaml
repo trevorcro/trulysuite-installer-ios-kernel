@@ -20,6 +20,8 @@ dependencies:
   # "A new version is available", for the installer itself.
   truly_app_update:
     path: ../packages/truly_app_update
+  # iPhone: the check of this iPhone, in Safari.
+  url_launcher: ^6.3.2
 
 dev_dependencies:
   flutter_test:
