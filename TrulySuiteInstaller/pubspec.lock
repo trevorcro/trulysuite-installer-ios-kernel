@@ -481,10 +481,24 @@ packages:
       relative: true
     source: path
     version: "0.1.0"
+  truly_app_launcher:
+    dependency: transitive
+    description:
+      path: "../packages/truly_app_launcher"
+      relative: true
+    source: path
+    version: "0.1.0"
   truly_app_update:
     dependency: "direct main"
     description:
       path: "../packages/truly_app_update"
+      relative: true
+    source: path
+    version: "0.1.0"
+  truly_apps:
+    dependency: transitive
+    description:
+      path: "../packages/truly_apps"
       relative: true
     source: path
     version: "0.1.0"

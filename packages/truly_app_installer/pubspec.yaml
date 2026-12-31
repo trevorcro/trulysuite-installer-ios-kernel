@@ -17,9 +17,9 @@ dependencies:
   # The site's list of builds, with each one's size and SHA-256.
   truly_app_update:
     path: ../truly_app_update
-  # The iPhone launcher: opening apps by their links, and those hidden.
-  url_launcher: ^6.3.2
-  shared_preferences: ^2.5.5
+  # The list of apps, and the screen that only opens them (an iPhone's).
+  truly_app_launcher:
+    path: ../truly_app_launcher
 
 dev_dependencies:
   flutter_test:
