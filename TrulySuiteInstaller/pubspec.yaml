@@ -1,0 +1,48 @@
+name: truly_suite_installer
+description: "A Truly Suite Launcher: installs every Truly app, and opens them."
+publish_to: 'none'
+
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+  flutter: ">=3.22.0"
+
+# Android and iPhone, and never on a store (the user, 2026-12-30).
+dependencies:
+  flutter:
+    sdk: flutter
+  # The whole app: the list, the downloads, the installs.
+  truly_app_installer:
+    path: ../packages/truly_app_installer
+  truly_ui:
+    path: ../packages/truly_ui
+  # "A new version is available", for the installer itself.
+  truly_app_update:
+    path: ../packages/truly_app_update
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  # The launcher icons (branding/truly-suite-icons/make_icons.js draws them).
+  flutter_launcher_icons: ^0.14.4
+
+# Drawn by branding/truly-suite-icons/make_icons.js into assets/icon; then
+# run `dart run flutter_launcher_icons`.
+flutter_launcher_icons:
+  image_path: "assets/icon/app_icon.png"
+  android: true
+  adaptive_icon_background: "assets/icon/app_icon_background.png"
+  adaptive_icon_foreground: "assets/icon/app_icon_foreground.png"
+  adaptive_icon_foreground_inset: 0
+  min_sdk_android: 24
+  ios: true
+  image_path_ios: "assets/icon/app_icon_ios.png"
+  remove_alpha_ios: true
+
+flutter:
+  uses-material-design: true
+  assets:
+    # The listed apps' icons (tool/app_icons.py makes them).
+    - assets/apps/

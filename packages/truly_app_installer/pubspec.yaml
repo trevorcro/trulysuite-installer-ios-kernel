@@ -1,0 +1,35 @@
+name: truly_app_installer
+description: "Downloads and installs a list of apps in the background, and opens them. Truly Suite Installer (2026-12-30)."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+  flutter: ">=3.22.0"
+
+# The one package that may install apps (REQUEST_INSTALL_PACKAGES). Never a
+# dependency of an app that goes to a store.
+dependencies:
+  flutter:
+    sdk: flutter
+  truly_ui:
+    path: ../truly_ui
+  # The site's list of builds, with each one's size and SHA-256.
+  truly_app_update:
+    path: ../truly_app_update
+  # The iPhone launcher: opening apps by their links, and those hidden.
+  url_launcher: ^6.3.2
+  shared_preferences: ^2.5.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  # Installing is Android only: an iPhone lets no app install another.
+  plugin:
+    platforms:
+      android:
+        package: com.trulysuite.truly_app_installer
+        pluginClass: TrulyAppInstallerPlugin
