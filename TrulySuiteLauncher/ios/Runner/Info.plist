@@ -39,8 +39,8 @@
 	<string>$(FLUTTER_BUILD_NUMBER)</string>
 	<key>ITSAppUsesNonExemptEncryption</key>
 	<false/>
-	<!-- The apps it looks for: ours (lib/our_apps.dart), then popularApps
-	     (truly_app_installer). iOS answers for 50 at most. -->
+	<!-- The apps it looks for: ourApps, then popularApps
+	     (truly_app_launcher). iOS answers for 50 at most. -->
 	<key>LSApplicationQueriesSchemes</key>
 	<array>
 		<string>com.trulysuite.friends</string>
